@@ -1,7 +1,7 @@
 Week 1:
 
-Threading and Tasks
+Lee - Threading and Tasks
 
 Week 2:
 
-Asynchronous and Parallelism 
+Matt - Asynchronous and Parallelism 
